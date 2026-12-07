@@ -2,6 +2,10 @@
 
 # Laravel Go Centrifugo
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-centrifugo?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-centrifugo/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-centrifugo/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-centrifugo/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-centrifugo?style=flat-square)](LICENSE.md)
+
 [Centrifugo](https://centrifugal.dev) client for [Laravel for Go](https://go.laravel.com):
 
 - broadcast events through the server HTTP API;
