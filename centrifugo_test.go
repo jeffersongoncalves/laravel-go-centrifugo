@@ -5,6 +5,7 @@ import (
 	"encoding/json"
 	"errors"
 	"reflect"
+	"strconv"
 	"strings"
 	"testing"
 	"time"
@@ -92,6 +93,10 @@ type User struct {
 	ID       int64
 	Password string
 }
+
+func (u User) AuthIdentifier() string    { return strconv.FormatInt(u.ID, 10) }
+func (u User) AuthPassword() string      { return u.Password }
+func (u User) AuthRememberToken() string { return "" }
 
 func TestTokenRoute(t *testing.T) {
 	client := laraveltest.New(t, laravel.Options{Packages: []laravel.Package{cf.New(configured)}})
